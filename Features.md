@@ -1,6 +1,6 @@
 # tictactoe features
 
-##AI
+## AI
 
 If AI is enabled, randomize position for "AI" to put their piece.
 ```java
