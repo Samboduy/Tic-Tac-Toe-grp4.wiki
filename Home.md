@@ -9,6 +9,7 @@ Welcome to the Tic-Tac-Toe-grp4 wiki!
 2. Aleksander Bjelk
 - Created the frame
 - Created the main function for recognizing the game "Tic Tac Toe", how to win.
+- Stand for most of the commenting and "cleaning" in the document.
 3. Linus Lindberg
 - Created the AI to play against
 - He generated the playing field
