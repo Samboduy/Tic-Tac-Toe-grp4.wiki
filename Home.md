@@ -3,5 +3,5 @@ Welcome to the Tic-Tac-Toe-grp4 wiki!
 
 1. Sam Danielsson
 2. Aleksander Bjelk
-3. Linus 
-4. Oliver
+3. Linus Lindberg
+4. Oliver Nilsson
