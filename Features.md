@@ -1,5 +1,5 @@
 # tictactoe features
-- AI
+- 
 If AI is enabled, randomize position for "AI" to put their piece.
 ```java
     public void AIMove() {
